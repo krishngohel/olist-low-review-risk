@@ -10,7 +10,7 @@ Scope and definitions: delivered orders with a carrier-pickup date, a customer-d
 
 ## 1. Install
 
-Requires Python 3.13 (versions in `requirements.txt` were frozen on 3.13) and, to rebuild the data from scratch, PostgreSQL 16.
+Requires Python 3.12 or newer (the versions in `requirements.txt` were frozen on 3.13; `numpy` and `scipy` need 3.12+) and, to rebuild the data from scratch, PostgreSQL 16.
 
 ```bash
 git clone <repo-url> && cd <repo-folder>
@@ -28,6 +28,7 @@ The analysis reads from the Olist Postgres dump (`olist_postgres.dump`, the cour
 ```bash
 createdb olist
 pg_restore --no-owner --dbname=olist olist_postgres.dump
+psql --dbname=olist -c "ANALYZE;"      # required: refreshes planner statistics; skipping it can make sql/02 run for many minutes
 export DATABASE_URL=postgresql+psycopg2://<user>:<password>@localhost:5432/olist   # Windows PowerShell: $env:DATABASE_URL="..."
 ```
 
