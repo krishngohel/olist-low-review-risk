@@ -1,0 +1,26 @@
+{
+  "R1": {
+    "rows_in_scope": 95823,
+    "low_review_orders": 12272,
+    "base_rate_all": 0.1281
+  },
+  "R3_split": {
+    "n_train": 70581,
+    "n_test": 25242,
+    "base_rate_train": 0.1381,
+    "base_rate_test": 0.1
+  },
+  "R5": {
+    "chosen_model": "logistic_regression",
+    "test_base_rate": 0.1,
+    "precision_top5": 0.3384,
+    "lift_top5": 3.382,
+    "recall_top5": 0.1691,
+    "flagged_orders_test": 1262,
+    "cv_gap_pp_gb_minus_lr": 0.68
+  },
+  "R7": {
+    "flagged_orders": 1262,
+    "flagged_low_review_rate": 0.3384
+  }
+}

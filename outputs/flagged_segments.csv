@@ -1,0 +1,5 @@
+risk_flag,flagged_orders_with_flag,share_of_flagged,low_review_rate_among_them
+late_handoff (picked up after shipping limit),390,0.309,0.369
+long_estimate (promised window >= 29 days),443,0.351,0.316
+heavy_order (top quarter by weight),615,0.487,0.348
+cross_state (seller and customer in different states),944,0.748,0.326

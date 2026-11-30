@@ -1,0 +1,11 @@
+model,top_fraction,precision
+logistic_regression,0.01,0.4642857142857143
+logistic_regression,0.02,0.4396039603960396
+logistic_regression,0.05,0.33835182250396195
+logistic_regression,0.1,0.24762282091917592
+logistic_regression,0.2,0.18740095087163233
+gradient_boosting,0.01,0.5515873015873016
+gradient_boosting,0.02,0.48118811881188117
+gradient_boosting,0.05,0.3716323296354992
+gradient_boosting,0.1,0.27020602218700474
+gradient_boosting,0.2,0.20106973058637084
