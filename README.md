@@ -83,4 +83,4 @@ Prompts, the model's unedited responses, and edits are saved in `ai/prompts/`:
 
 Each prompt has the five parts (role, context, task, constraints, output format) and a refuse-if constraint.
 
-Use of AI in building this repository: the initial versions of the SQL files, `src/olist_utils.py`, the notebook, the AI prompts and responses, and this README were drafted with Claude (Claude Sonnet 5.5). The proposal, the choice of question, and the review of results are the author's. *[Author: edit this paragraph to accurately describe what you reviewed and changed, per the course AI Assistance Policy.]*
+Use of AI in building this repository: the initial versions of the SQL files, `src/olist_utils.py`, the notebook, the AI prompts and responses, and this README were drafted with Claude (Claude Sonnet 5.5). The proposal, the choice of question, and the review of results are the author's. The author re-ran the notebook and checked the key results, checked the English translations of the comment themes against the source Portuguese comments, and reworded the draft outreach emails.
