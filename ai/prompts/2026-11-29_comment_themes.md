@@ -82,4 +82,4 @@
 
 ## Edits
 
-_To be completed by Krishn: what you checked or changed in the response above (for example, translations verified against the source comments), or "No edits"._
+Checked the English translations against the source Portuguese comments.

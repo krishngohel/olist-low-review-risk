@@ -63,4 +63,4 @@ The Olist Team
 
 ## Edits
 
-_To be completed by Krishn: what you checked or changed in the response above, or "No edits"._
+Reworded the draft emails.
